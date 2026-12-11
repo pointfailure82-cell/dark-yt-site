@@ -9,11 +9,14 @@
 <p>The dark-yt uploader is used only by the channel owner, to upload videos to the owner's own YouTube channel. It is not offered to other users.</p>
 
 <h2>What Google data it accesses</h2>
-<p>The app requests two Google OAuth scopes:</p>
+<p>The app requests four Google OAuth scopes:</p>
 <ul>
 <li><code>https://www.googleapis.com/auth/youtube.upload</code>: used only to upload videos, with their title, description and thumbnail, to the owner's own channel.</li>
 <li><code>https://www.googleapis.com/auth/youtube.force-ssl</code>: used only to read the status of a video the app uploaded and to change that video from private to public. This happens only when the owner runs the publish command by hand.</li>
+<li><code>https://www.googleapis.com/auth/yt-analytics.readonly</code>: read-only access to the YouTube Analytics reports of the owner's own channel (views, watch time, audience retention, impressions), used to review how the channel's videos perform.</li>
+<li><code>https://www.googleapis.com/auth/yt-analytics-monetary.readonly</code>: read-only access to the estimated revenue reports of the owner's own channel, used for the same review.</li>
 </ul>
+<p>Analytics reports are saved as files on the owner's own computer and are not shared with anyone.</p>
 <p>The app does not read, change or delete any other data in the Google account, such as other videos, comments, ratings or captions.</p>
 
 <h2>How data is stored</h2>
