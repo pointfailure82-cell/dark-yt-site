@@ -3,13 +3,18 @@
 <title>Privacy policy – dark-yt</title><link rel="stylesheet" href="style.css"></head>
 <body>
 <h1>Privacy policy for the dark-yt uploader</h1>
-<p>Effective December 11, 2026.</p>
+<p>Effective December 11, 2026. Updated December 11, 2026.</p>
 
 <h2>Who uses this app</h2>
 <p>The dark-yt uploader is used only by the channel owner, to upload videos to the owner's own YouTube channel. It is not offered to other users.</p>
 
 <h2>What Google data it accesses</h2>
-<p>The app requests one Google OAuth scope: <code>https://www.googleapis.com/auth/youtube.upload</code>. It uses this scope only to upload videos, with their title, description and thumbnail, to the owner's own channel. It does not read, change or delete other data in the Google account.</p>
+<p>The app requests two Google OAuth scopes:</p>
+<ul>
+<li><code>https://www.googleapis.com/auth/youtube.upload</code>: used only to upload videos, with their title, description and thumbnail, to the owner's own channel.</li>
+<li><code>https://www.googleapis.com/auth/youtube.force-ssl</code>: used only to read the status of a video the app uploaded and to change that video from private to public. This happens only when the owner runs the publish command by hand.</li>
+</ul>
+<p>The app does not read, change or delete any other data in the Google account, such as other videos, comments, ratings or captions.</p>
 
 <h2>How data is stored</h2>
 <p>The OAuth token is stored in a local file on the owner's own computer. It is not sent to any server other than Google's.</p>
